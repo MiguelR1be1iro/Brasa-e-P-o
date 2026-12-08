@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Brasa e Pão</title>
+  <desc id="desc">Identidade visual artesanal para uma hamburgueria, em laranja dourado sobre verde escuro.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffb334"/><stop offset="1" stop-color="#f28a16"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.5" height="1.6"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx="8" dy="10" result="b"/><feFlood flood-color="#07100b" flood-opacity=".9"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="520" rx="30" fill="#0b1710"/>
+  <circle cx="1040" cy="254" r="166" fill="#28603e" opacity=".72"/>
+  <circle cx="1040" cy="254" r="145" fill="#397c50"/>
+  <g transform="translate(930 188)">
+    <path d="M25 73c-9-22 7-47 31-55 29-10 69-2 83 22 5 8 7 18 5 31H25Z" fill="#f4b26d" stroke="#eb9450" stroke-width="5"/>
+    <path d="M25 76c28-12 43 8 65 0 23-9 35-10 55 0v13H25Z" fill="#69a95b"/>
+    <path d="M25 89h120l-11 21H36Z" fill="#d83d4d"/>
+    <path d="M26 108h119l-11 14H38Z" fill="#f2c73e"/>
+    <rect x="23" y="120" width="125" height="24" rx="11" fill="#623b2b"/>
+    <path d="M35 143h101c-2 18-11 25-23 25H57c-12 0-20-8-22-25Z" fill="#e9a370"/>
+    <g fill="#f9e5c4"><ellipse cx="57" cy="41" rx="4" ry="5"/><ellipse cx="81" cy="32" rx="4" ry="5"/><ellipse cx="105" cy="40" rx="4" ry="5"/><ellipse cx="125" cy="52" rx="4" ry="5"/></g>
+    <path d="M17 75c8-1 15-8 23-10m111 8 14 3" fill="none" stroke="#81bc62" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#shadow)" text-anchor="middle" font-family="Brush Script MT, Segoe Script, Comic Sans MS, cursive" font-weight="900" font-style="italic" fill="url(#gold)" stroke="#24170c" stroke-width="9" stroke-linejoin="round" paint-order="stroke">
+    <text x="490" y="238" font-size="150" letter-spacing="-8">Brasa</text>
+    <text x="475" y="363" font-size="108" letter-spacing="-5">e Pão</text>
+  </g>
+  <path d="M204 402c73 55 232 28 329 13 69-11 126-14 170-36-22 23-48 37-80 43" fill="none" stroke="#f1a329" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M260 439c91 14 231 9 315-3" fill="none" stroke="#ffbd4b" stroke-width="3" opacity=".8" stroke-linecap="round"/>
+  <g fill="none" stroke="#ffe8bd" stroke-width="2" opacity=".85" stroke-linecap="round"><path d="M124 148c10-32 30-56 56-71M133 160l-9 5M804 145c11-24 27-41 48-53M851 132l7-4M780 379c19 13 40 18 63 19"/></g>
+  <g fill="#ffe6b1"><circle cx="175" cy="340" r="4"/><circle cx="812" cy="235" r="3"/><circle cx="162" cy="365" r="2.5"/></g>
+</svg>
+
